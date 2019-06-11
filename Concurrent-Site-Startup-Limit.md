@@ -7,3 +7,6 @@ The limit is not configurable.
 If more than 8 sites are requested to start simultaneously, the site starts are queued.  As soon as one site start completes, queued sites will be automatically started.
 
 Requests for sites which are queued are still subject to a 4 minute timeout.  If the request expires before the site could be started, the client will receive a 502 response.
+
+### Tags
+June 2019
